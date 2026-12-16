@@ -1,0 +1,16 @@
+[package]
+name = "ztab"
+version = "0.1.0"
+edition = "2024"
+description = "Zoxide-style fuzzy tab switcher for Chrome via Native Messaging and local IPC"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.28"
+dirs = "6.0"
+interprocess = "2.2"
+nucleo-matcher = "0.3"
+ratatui = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+url = "2.5"

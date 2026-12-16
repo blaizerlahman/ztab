@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "ztab — Terminal Tab Switcher",
+  "version": "0.1.0",
+  "description": "Connects your open browser tabs to the ztab CLI for instant zoxide-style fuzzy tab switching.",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "nativeMessaging",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "ztab",
+    "default_popup": "popup.html"
+  }
+}
